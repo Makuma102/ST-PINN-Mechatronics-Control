@@ -31,11 +31,11 @@ def run_benchmark(target_model, name, inputs, device, iterations=100):
         
     end_time = time.time()
     avg_time_ms = ((end_time - start_time) / iterations) * 1000
-    print(f"⏱️ {name} Latency (200 steps): {avg_time_ms:.2f} ms")
+    print(f"{name} Latency (200 steps): {avg_time_ms:.2f} ms")
 
 def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    print(f"🔧 Benchmarking on: {device}")
+    print(f"Benchmarking on: {device}")
 
     model = SmartActuatorLSTM().to(device)
     model.eval()
