@@ -1,0 +1,9 @@
+```text
+# Standard dependencies
+numpy
+matplotlib
+
+# PyTorch (Note: The original project utilized the Nightly build for RTX 5070 Blackwell support)
+# To replicate the exact sm_120 hardware acceleration, use:
+# pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128
+torch
